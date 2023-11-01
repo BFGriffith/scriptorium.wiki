@@ -1,0 +1,3 @@
+> If you’ve ever wanted your computer to speak complete utter gibberish to you (or an unsuspecting co-worker／friend／family member), look no further than OS X Terminal app, [text-to-speech](https://osxdaily.com/tag/text-to-speech/)…
+* `curl -s https://baconipsum.com/api/?type=all-meat | say`
+* `curl -s horseebooksipsum.com/api/v1/ | say`
